@@ -1,7 +1,5 @@
 # LONGX Wi-Fi Marketplace
 
-
-
 > A prepaid Wi-Fi marketplace for Tanzania — connecting local hotspot owners with customers who need affordable, short-term internet access.
 
 ---
